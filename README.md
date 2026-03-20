@@ -1,2 +1,3 @@
-# smart-ml-project-yatl
-Automated issue comment bot repository
+# Smart Ml Project Yatl
+
+Automated issue comment bot repository.
